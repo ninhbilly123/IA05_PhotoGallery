@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Tell Tailwind where to scan for class usage (v4 PostCSS plugin) */
+@source "../index.html";
+@source "./**/*.{js,jsx,ts,tsx}";
+
+/* App global styles (small tweaks) */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #f9fafb; /* tailwind gray-50 */
+  color: #111827; /* tailwind gray-900 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container-app {
+  max-width: 72rem; /* ~max-w-6xl */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem; /* px-4 */
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-app {
+    padding-left: 1.5rem; /* sm:px-6 */
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-app {
+    padding-left: 2rem; /* lg:px-8 */
+    padding-right: 2rem;
+  }
+}
